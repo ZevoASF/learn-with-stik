@@ -1,0 +1,192 @@
+{
+ "parts": {
+  "A": "vo/A.mp3",
+  "B": "vo/B.mp3",
+  "C": "vo/C.mp3",
+  "D": "vo/D.mp3",
+  "E": "vo/E.mp3",
+  "F": "vo/F.mp3"
+ },
+ "order": [
+  [
+   "A",
+   "start",
+   "way number one"
+  ],
+  [
+   "A",
+   "way number one",
+   "way number two"
+  ],
+  [
+   "E",
+   "money meter time",
+   "on the money meter"
+  ],
+  [
+   "A",
+   "way number two",
+   "way number three"
+  ],
+  [
+   "E",
+   "on the money meter",
+   "freelancing on the meter"
+  ],
+  [
+   "A",
+   "way number three",
+   "end"
+  ],
+  [
+   "E",
+   "freelancing on the meter",
+   "meter check for"
+  ],
+  [
+   "B",
+   "start",
+   "way number five"
+  ],
+  [
+   "E",
+   "meter check for",
+   "the meter says"
+  ],
+  [
+   "B",
+   "way number five",
+   "way number six"
+  ],
+  [
+   "E",
+   "the meter says",
+   "products on the"
+  ],
+  [
+   "B",
+   "way number six",
+   "way number seven"
+  ],
+  [
+   "E",
+   "products on the",
+   "digital products on"
+  ],
+  [
+   "B",
+   "way number seven",
+   "end"
+  ],
+  [
+   "E",
+   "digital products on",
+   "interest on the"
+  ],
+  [
+   "C",
+   "start",
+   "way number eight"
+  ],
+  [
+   "C",
+   "way number eight",
+   "way number nine"
+  ],
+  [
+   "E",
+   "interest on the",
+   "dividends on the"
+  ],
+  [
+   "C",
+   "way number nine",
+   "way number ten"
+  ],
+  [
+   "E",
+   "dividends on the",
+   "capital gains on"
+  ],
+  [
+   "C",
+   "way number ten",
+   "way number eleven"
+  ],
+  [
+   "E",
+   "capital gains on",
+   "rent on the"
+  ],
+  [
+   "C",
+   "way number eleven",
+   "end"
+  ],
+  [
+   "E",
+   "rent on the",
+   "end"
+  ],
+  [
+   "D",
+   "start",
+   "so let's put"
+  ],
+  [
+   "D",
+   "so let's put",
+   "now i want"
+  ],
+  [
+   "F",
+   "start",
+   "end"
+  ],
+  [
+   "D",
+   "now i want",
+   "end"
+  ]
+ ],
+ "gaps": [
+  [
+   "A",
+   "ready",
+   3.5
+  ],
+  [
+   "B",
+   "make per hour",
+   3.5
+  ],
+  [
+   "B",
+   "make $1 000",
+   3.5
+  ],
+  [
+   "C",
+   "earn in a year",
+   3.5
+  ],
+  [
+   "F",
+   "ceiling of a job",
+   3.0
+  ],
+  [
+   "F",
+   "your profit",
+   3.0
+  ],
+  [
+   "F",
+   "while you sleep",
+   3.0
+  ]
+ ],
+ "pad": 0.45,
+ "out_audio": "../../../public/stik/money/vo.wav",
+ "out_words": "../../../src/stik/money/words.json"
+}

@@ -1,0 +1,12 @@
+{
+  "aspect": "16:9",
+  "style": "Wide 16:9 landscape composition. Style: mixed-media editorial collage like a modern documentary explainer: retro black-and-white or faded photo cut-outs and engraved museum-style illustrations with a thick white torn-paper border, placed on flat warm colour fields (mustard yellow, cream, navy blue, coral), halftone dot texture, paper grain, a few hand-drawn red marker arrows and circles. People appear whole, feet visible, natural hands, no recognisable real people. No text, no letters, no numbers, no logos, no brand names, no readable writing anywhere. Keep the right 40% of the frame calm and mostly flat colour for on-screen labels.",
+  "images": {
+    "yap": "A tropical Pacific island beach with palm trees and several huge round carved stone wheels with a hole in the centre standing upright on the sand, taller than the islanders in simple traditional clothing standing beside them; out at sea a small wooden raft in stormy waves with one stone wheel sinking below the surface.",
+    "ledger": "Ancient Mesopotamian clay tablets covered in wedge-shaped marks (abstract, not readable) next to a bundle of medieval wooden tally sticks with notches, one stick split lengthwise into two matching halves, and a pile of grain in a woven basket.",
+    "lydia": "An ancient goldsmith in a robe striking a small lump of pale gold with a hammer and an iron punch on an anvil, a pile of small rough stamped ancient coins with a lion-head design beside him, an ancient city with columns in the background.",
+    "song": "A busy medieval Chinese market street from the Song dynasty: a merchant struggling under the weight of long heavy strings of round coins with square holes over his shoulders, while another smiling merchant hands over a single sheet of blank decorated paper money.",
+    "hyper": "A 1920s street scene: a man pushing an overflowing wooden wheelbarrow piled high with bundles of plain banknotes (no symbols, no numbers) toward a small bakery shop window with a single loaf of bread on display.",
+    "paycheck": "A giant paper pay slip (blank, no writing) being cut into several slices by huge scissors, each slice floating away toward small symbolic objects: a house, a shopping cart, a government building with columns, a piggy bank."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "learn-with-stik",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Learn with Stik: long-form stickman explainer videos rendered with Remotion",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render",
+    "build": "remotion bundle"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "^4.0.539",
+    "@remotion/google-fonts": "^4.0.539",
+    "@remotion/three": "^4.0.543",
+    "@types/three": "^0.187.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.539",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "prettier": "^3.9.10",
+    "typescript": "^7.0.2"
+  }
+}

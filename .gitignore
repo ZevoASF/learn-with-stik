@@ -1,0 +1,12 @@
+node_modules/
+out/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+
+# vocea lipită (.wav) se regenerează cu scripts/stik_assemble.py; variantele de voce nealese stau local
+public/stik/**/vo.wav
+learn-with-stik/episoade/*/vo/takes/
